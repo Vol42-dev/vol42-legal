@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vol.42 — Small apps that do one job properly</title>
-<meta name="description" content="Vol.42 makes focused apps for Android and Windows: Ownitory home inventory, DualDash world clock and system monitor, and INKEY RACK for MPC Sample kits. No accounts, no tracking.">
+<meta name="description" content="Vol.42 makes focused apps for Android and Windows: Ownitory home inventory and DualDash world clock and system monitor. No accounts, no tracking.">
 <meta property="og:title" content="Vol.42 — Small apps that do one job properly">
-<meta property="og:description" content="Ownitory, DualDash and INKEY RACK. No accounts, no tracking, your data stays on your device.">
+<meta property="og:description" content="Ownitory and DualDash. No accounts, no tracking, your data stays on your device.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
   @font-face { font-family: "Fraunces"; src: url(assets/fonts/fraunces_semibold_italic.ttf) format("truetype"); font-style: italic; font-weight: 600; font-display: swap; }
@@ -18,7 +18,6 @@
     --paper: #F5F1E8; --card: #FFFDF7; --ink: #2B2620; --muted: #6E655A; --line: rgba(43,38,32,.12);
     --green: #3E6B52;
     --dd-bg: #11151C; --dd-ink: #E6EAF0; --dd-muted: #8C96A5; --dd-acc: #4FC3F7;
-    --ik-bg: #121214; --ik-ink: #F1EBDD; --ik-muted: #A39D90; --ik-acc: #E8B23A;
     --serif: "Fraunces", Georgia, serif; --sans: "Manrope", -apple-system, system-ui, sans-serif;
   }
   * { box-sizing: border-box; }
@@ -90,16 +89,6 @@
   .dd .shot { background: radial-gradient(90% 80% at 50% 40%, #1E2A38 0%, var(--dd-bg) 70%); }
   .dd .shot img { width: 62%; max-width: 300px; border-radius: 14px; box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.06); }
 
-  /* INKEY RACK */
-  .ik { --acc: var(--ik-acc); background: var(--ik-bg); color: var(--ik-ink); grid-template-columns: 1fr; }
-  .ik .copy { padding-bottom: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; align-items: end; }
-  .ik .sub { color: var(--ik-muted); }
-  .ik h2 { font-family: Impact, "Arial Narrow", "Roboto Condensed", sans-serif; font-style: normal; font-weight: 400; letter-spacing: .01em; color: var(--ik-acc); }
-  .ik .btn { color: #121214; }
-  .ik .shot { padding: 24px 48px 40px; flex-direction: column; }
-  .ik .shot img { width: 100%; border-radius: 12px; box-shadow: 0 30px 70px rgba(0,0,0,.6), 0 0 0 1px rgba(232,178,58,.18); }
-  .ik .note { font-size: 12px; color: var(--ik-muted); margin: 16px 0 0; align-self: flex-start; }
-
   /* about + footer */
   .about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 72px 0; scroll-margin-top: 64px; }
   .about h2 { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 34px; margin: 0 0 12px; line-height: 1.1; }
@@ -123,12 +112,11 @@
     .principles { margin-bottom: 48px; }
     .principles div, .principles div + div { padding: 16px 0; border-left: 0; }
     .principles div + div { border-top: 1px solid var(--line); }
-    .app, .ik .copy, .about { grid-template-columns: 1fr; }
+    .app, .about { grid-template-columns: 1fr; }
     .app { border-radius: 22px; min-height: 0; margin-bottom: 20px; }
     .app .copy { padding: 30px 22px 26px; }
     .own .shot, .dd .shot { order: -1; padding: 32px 16px; }
     .own .shot { min-height: 0; }
-    .ik .shot { padding: 4px 16px 26px; }
     .about { gap: 28px; padding: 48px 0; }
     .docs a { margin-left: 0; margin-right: 14px; }
   }
@@ -146,7 +134,6 @@
     <nav>
       <a href="#ownitory">Ownitory</a>
       <a href="#dualdash">DualDash</a>
-      <a href="#inkeyrack">INKEY RACK</a>
       <a href="#about">Privacy &amp; terms</a>
     </nav>
   </div>
@@ -167,10 +154,6 @@
       <a class="tile" href="#dualdash">
         <svg width="46" height="46" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#11151C"/><circle cx="50" cy="50" r="27" stroke="#4FC3F7" stroke-width="7" fill="none"/><path d="M50 34 V50 L61 57" stroke="#4FC3F7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
         <div><b>DualDash</b><span>World clock &amp; system monitor · Windows</span></div>
-      </a>
-      <a class="tile" href="#inkeyrack">
-        <svg width="46" height="46" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#121214"/><circle cx="50" cy="50" r="30" stroke="#3A3A44" stroke-width="2" fill="none"/><circle cx="50" cy="50" r="21" stroke="#3A3A44" stroke-width="2" fill="none"/><circle cx="50" cy="50" r="12" fill="#E8B23A"/><circle cx="50" cy="50" r="3" fill="#0B0B0D"/></svg>
-        <div><b>INKEY RACK</b><span>VST3 rack &amp; MPC Sample kits · Windows</span></div>
       </a>
     </div>
   </section>
@@ -226,33 +209,6 @@
     </div>
   </section>
 
-  <!-- INKEY RACK -->
-  <section class="app ik" id="inkeyrack">
-    <div class="copy">
-      <div>
-        <div class="platform">Windows 10 &amp; 11 · Microsoft Store</div>
-        <h2>INKEY RACK</h2>
-        <p class="sub">Turn the VST3 instruments you already own into kits for the MPC Sample, and play them live, always in key.</p>
-      </div>
-      <div>
-        <ul>
-          <li>Export any instrument as a 16-pad MPC Sample kit, up to eight banks</li>
-          <li>Every pad plays in key: 15 scales, any root</li>
-          <li>Kit Builder for your own WAV one-shots</li>
-          <li>Low-latency WASAPI output. No internet, no account</li>
-        </ul>
-        <div class="cta-row">
-          <a class="btn" href="https://apps.microsoft.com/detail/9P7BD30L3HCL" rel="noopener">Get it from Microsoft Store</a>
-          <span class="legal"><a href="inkeyrack/privacy.html">Privacy</a><a href="inkeyrack/terms.html">Terms</a></span>
-        </div>
-      </div>
-    </div>
-    <div class="shot">
-      <img src="assets/inkeyrack-rack.webp" width="1200" height="675" alt="INKEY RACK main window with key and scale controls and a 16-pad grid" loading="lazy">
-      <p class="note">Akai Professional and MPC are trademarks of inMusic Brands, Inc. INKEY RACK is independent and not affiliated with or endorsed by them. VST is a registered trademark of Steinberg Media Technologies GmbH.</p>
-    </div>
-  </section>
-
   <section class="about" id="about">
     <div>
       <h2>Privacy is the design, not a setting.</h2>
@@ -262,7 +218,6 @@
     <div class="docs">
       <div><b>Ownitory</b><span><a href="ownitory/privacy.html">Privacy Policy</a><a href="ownitory/terms.html">Terms &amp; Conditions</a></span></div>
       <div><b>DualDash</b><span><a href="dualdash/privacy.html">Privacy Policy</a><a href="dualdash/terms.html">Terms &amp; Conditions</a></span></div>
-      <div><b>INKEY RACK</b><span><a href="inkeyrack/privacy.html">Privacy Policy</a><a href="inkeyrack/terms.html">Terms &amp; Conditions</a></span></div>
     </div>
   </section>
 
