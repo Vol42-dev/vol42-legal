@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Inventory App for Homeowners &amp; Renters Insurance | Ownitory</title>
+<meta name="description" content="Document your belongings for homeowners or renters insurance: photos, values, receipts and an itemized PDF report. Works offline. $4.99 once, no account.">
+<link rel="canonical" href="https://vol42.dev/ownitory/us/">
+<link rel="alternate" hreflang="en-GB" href="https://vol42.dev/ownitory/">
+<link rel="alternate" hreflang="en-US" href="https://vol42.dev/ownitory/us/">
+<link rel="alternate" hreflang="x-default" href="https://vol42.dev/ownitory/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vol42.dev/ownitory/us/">
+<meta property="og:title" content="Ownitory: Home Inventory App for Insurance">
+<meta property="og:description" content="A private record of what you own, ready before you need to claim. Offline, no account, pay once.">
+<meta property="og:image" content="https://vol42.dev/assets/ownitory-app-us-home.webp">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Ownitory – Home Inventory","url":"https://vol42.dev/ownitory/us/","operatingSystem":"Android 8.0 or later","applicationCategory":"UtilitiesApplication","description":"Home inventory app for insurance: photograph and value belongings room by room, attach receipts and create PDF reports, offline.","installUrl":"https://play.google.com/store/apps/details?id=com.ownwise.app","offers":{"@type":"Offer","price":"4.99","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Vol.42","url":"https://vol42.dev/"}}
+</script>
+<style>
+  @font-face { font-family: "Fraunces"; src: url(../../assets/fonts/fraunces_semibold_italic.ttf) format("truetype"); font-style: italic; font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Manrope"; src: url(../../assets/fonts/manrope_regular.ttf) format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Manrope"; src: url(../../assets/fonts/manrope_semibold.ttf) format("truetype"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Manrope"; src: url(../../assets/fonts/manrope_bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+  :root { --paper: #F5F1E8; --card: #FFFDF7; --ink: #2B2620; --muted: #6E655A; --line: rgba(43,38,32,.14); --green: #3E6B52; --night: #15130E;
+    --serif: "Fraunces", Georgia, serif; --sans: "Manrope", -apple-system, system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: var(--green); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2 { font-family: var(--serif); font-style: italic; font-weight: 600; letter-spacing: -.01em; margin: 0; text-wrap: balance; }
+  h2 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.12; }
+
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 22px; }
+  header .link { font-weight: 600; font-size: 14px; text-decoration: none; }
+
+  .hero { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; padding: 40px 0 72px; }
+  .hero h1 { font-size: clamp(36px, 5.2vw, 60px); line-height: 1.05; }
+  .name { font-weight: 700; margin: 0 0 14px; color: var(--green); }
+  .lead { font-size: clamp(17px, 1.8vw, 19px); color: var(--muted); max-width: 50ch; margin: 20px 0 28px; }
+  .btn { display: inline-block; padding: 14px 24px; border-radius: 999px; background: var(--green); color: #FFFDF7; font-weight: 700; text-decoration: none; }
+  .btn:hover { filter: brightness(1.08); }
+  .price { margin: 14px 0 0; font-size: 15px; color: var(--muted); }
+  .phone { border-radius: 30px; padding: 7px; background: #E2DACE; box-shadow: 0 24px 50px rgba(36,56,44,.2); max-width: 290px; margin: 0 auto; }
+  .phone img { border-radius: 24px; }
+
+  .step { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 56px 0; border-top: 1px solid var(--line); }
+  .step:nth-of-type(odd) .phone { order: -1; }
+  .step p { color: var(--muted); max-width: 48ch; margin: 14px 0 0; }
+  .step ul { margin: 16px 0 0; padding-left: 20px; }
+  .step li { margin-bottom: 8px; }
+  .step li::marker { color: var(--green); }
+
+  .private { background: var(--night); color: #F1ECE0; border-radius: 28px; padding: 52px 48px; margin: 24px 0 72px; }
+  .private > p { color: #B9B1A2; max-width: 60ch; margin: 14px 0 28px; }
+  .private dl { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 48px; margin: 0; }
+  .private dt { font-weight: 700; }
+  .private dd { margin: 2px 0 0; color: #B9B1A2; font-size: 15px; }
+
+  .faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; padding-bottom: 72px; }
+  details { border-top: 1px solid var(--line); }
+  details:last-child { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 700; padding: 16px 0; }
+  details p { margin: 0 0 18px; color: var(--muted); max-width: 60ch; }
+
+  .end { background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 44px 48px; margin-bottom: 64px; }
+  .end p { color: var(--muted); max-width: 56ch; margin: 12px 0 24px; }
+  .end .alt { display: inline-block; margin-left: 18px; font-weight: 600; }
+
+  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; font-size: 14px; color: var(--muted); }
+  footer a { font-weight: 600; text-decoration: none; margin-right: 16px; }
+  footer p { margin: 0 0 10px; }
+
+  @media (max-width: 800px) {
+    .hero, .step, .faq { grid-template-columns: 1fr; }
+    .hero { gap: 36px; padding: 20px 0 52px; }
+    .step { gap: 28px; padding: 44px 0; }
+    .step:nth-of-type(odd) .phone { order: 0; }
+    .phone { max-width: 250px; }
+    .private, .end { padding: 34px 24px; border-radius: 22px; }
+    .private dl { grid-template-columns: 1fr; }
+    .faq { gap: 20px; }
+    .end .alt { display: block; margin: 18px 0 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="https://vol42.dev/" aria-label="Vol.42 home">
+      <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" rx="18" fill="#3E6B52"/><circle cx="33" cy="51" r="12" fill="#FFFDF7"/><rect x="53" y="41" width="30" height="20" rx="6" fill="#FFFDF7"/></svg>
+      Vol.42
+    </a>
+    <a class="link" href="#questions">Questions</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div>
+      <p class="name">Ownitory for Android</p>
+      <h1>The home inventory app for homeowners and renters insurance</h1>
+      <p class="lead">Photograph what you own, room by room. Add values and receipts. If something is lost, damaged or stolen, you already have an itemized report to send your insurance company.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.ownwise.app&amp;referrer=utm_source%3Dvol42_ownitory%26utm_medium%3Dweb%26utm_campaign%3Downitory_us_top">Get Ownitory on Google Play</a>
+      <p class="price">$4.99 once in the US. No subscription, ads or account.</p>
+    </div>
+    <div class="phone"><img src="../../assets/ownitory-app-us-home.webp" width="540" height="960" alt="Ownitory home screen: total value $4,139, 4 of 7 items claim-ready, and a list of items missing a value or receipt"></div>
+  </div>
+
+  <section class="step">
+    <div>
+      <h2>Record a room in one go</h2>
+      <p>Take photos of everything in the room first, then fill in the details when you have time.</p>
+      <ul>
+        <li>Brand, model, serial number and condition</li>
+        <li>What you paid, and what it's worth today</li>
+        <li>Receipts and documents, as photos or PDFs</li>
+        <li>Running totals for each room and your whole home</li>
+      </ul>
+    </div>
+    <div class="phone"><img src="../../assets/ownitory-app-us-room.webp" width="540" height="960" loading="lazy" alt="Living room in Ownitory with four photographed items, their values and whether each has a receipt"></div>
+  </section>
+
+  <section class="step">
+    <div>
+      <h2>See what's missing before you need it</h2>
+      <p>An item counts as claim-ready when it has a photo, a value and a receipt. Ownitory shows how many are ready and lists the ones that need attention.</p>
+      <ul>
+        <li>High-value items are flagged, using a limit you set</li>
+        <li>Reminders when your backup is overdue</li>
+        <li>Separate properties, such as a home and a vacation house</li>
+      </ul>
+    </div>
+    <div class="phone"><img src="../../assets/ownitory-app-us-item.webp" width="540" height="960" loading="lazy" alt="A laptop in Ownitory with its purchase price, today's value and an attached receipt"></div>
+  </section>
+
+  <section class="step">
+    <div>
+      <h2>Give your adjuster a clear report</h2>
+      <p>Mark items as lost, damaged or stolen and describe what happened. Then create the report you need and preview it before sharing.</p>
+      <ul>
+        <li>Claim packet: only the affected items, with totals</li>
+        <li>Full inventory or single-room PDF, with photos</li>
+        <li>CSV file for Excel or Google Sheets</li>
+      </ul>
+    </div>
+    <div class="phone"><img src="../../assets/ownitory-app-us-export.webp" width="540" height="960" loading="lazy" alt="Ownitory export screen with a backup file, full inventory PDF, room report, insurance claim packet and CSV spreadsheet"></div>
+  </section>
+
+  <section class="private">
+    <h2>A list of everything you own should stay with you</h2>
+    <p>Your inventory is stored on your phone. Ownitory never uploads it, and we can't see it.</p>
+    <dl>
+      <div><dt>Works offline</dt><dd>No feature needs an internet connection.</dd></div>
+      <div><dt>No account</dt><dd>Open the app and start. There's nothing to sign up for.</dd></div>
+      <div><dt>App lock</dt><dd>Optional fingerprint or PIN when the app opens.</dd></div>
+      <div><dt>Location removed</dt><dd>GPS data is stripped from the photos you save, unless you turn that off.</dd></div>
+    </dl>
+  </section>
+
+  <section class="faq" id="questions">
+    <h2>Questions</h2>
+    <div>
+      <details open><summary>What happens if I lose my phone?</summary><p>Because nothing is uploaded, you need a backup. Ownitory saves your whole inventory, photos included, to one file. Keep that file somewhere other than your phone, and you can restore it on another Android phone. Without a backup, the inventory can't be recovered.</p></details>
+      <details><summary>Will my insurance company accept the report?</summary><p>That is always your insurance company's decision. The report sets out photos, values and item details clearly, but check your policy to see what evidence it asks for. Ownitory isn't affiliated with any insurance company.</p></details>
+      <details><summary>Is it really a one-time payment?</summary><p>Yes. You pay once on Google Play, and every feature is included with no limit on items or reports. The price varies by country.</p></details>
+      <details><summary>Is it useful if I rent?</summary><p>Yes. Your landlord's insurance usually doesn't cover your belongings, so a record of what you own is useful for your own renters insurance.</p></details>
+      <details><summary>Which phones does it work on?</summary><p>Android phones running Android 8.0 or later. There's no iPhone version.</p></details>
+    </div>
+  </section>
+
+  <section class="end">
+    <h2>Start with one room</h2>
+    <p>Pick the room with your most valuable things. Photograph them today, then add values and receipts when you have time.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.ownwise.app&amp;referrer=utm_source%3Dvol42_ownitory%26utm_medium%3Dweb%26utm_campaign%3Downitory_us_bottom">Get Ownitory on Google Play</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://vol42.dev/ownitory/privacy.html">Privacy</a><a href="https://vol42.dev/ownitory/terms.html">Terms</a><a href="https://vol42.dev/ownitory/">UK version</a><a href="mailto:support@vol42.dev">support@vol42.dev</a></p>
+    <p>© 2026 Vol.42. General information, not insurance advice. Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>
